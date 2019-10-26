@@ -12,7 +12,7 @@ Deliverables:
     QA Test Plan: each element of the TDD should be broken down into testable elements
 ```
 
-- [ ] Update Canvas, Game loop, World/Environment doc
+- [x] Update Canvas, Game loop, World/Environment doc
 - [x] Feature List
 - [x] TDD
 - [x] Milestone Schedule
