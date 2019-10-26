@@ -15,5 +15,5 @@ Deliverables:
 - [ ] Update Canvas, Game loop, World/Environment doc
 - [x] Feature List
 - [x] TDD
-- [ ] Milestone Schedule
-- [ ] QA Test Plan
+- [x] Milestone Schedule
+- [x] QA Test Plan
