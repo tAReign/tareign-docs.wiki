@@ -1,0 +1,1 @@
+![game loop](https://raw.githubusercontent.com/tAReign/tareign-docs/master/gameloop.PNG)
